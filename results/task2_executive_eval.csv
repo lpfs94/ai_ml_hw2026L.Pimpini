@@ -1,0 +1,9 @@
+case,unknown_mode,success,replans,actions,init_dist_m,final_dist_m,sim_time_sec
+Video1_Known_7x7,False,True,4,12,3.5,0.16,30.0
+Video2_Unknown_7x7,True,True,4,12,3.5,0.16,30.0
+Bench_Knw_s10,False,True,2,10,3.39,0.25,30.32
+Bench_Unk_s10,True,True,3,15,3.39,0.29,43.88
+Bench_Knw_s20,False,True,3,12,3.84,0.16,36.36
+Bench_Unk_s20,True,True,2,13,3.84,0.24,41.4
+Bench_Knw_s30,False,True,3,11,3.5,0.15,32.2
+Bench_Unk_s30,True,True,3,13,3.5,0.16,40.8

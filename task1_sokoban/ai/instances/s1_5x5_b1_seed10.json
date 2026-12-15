@@ -1,0 +1,38 @@
+{
+  "rows": 5,
+  "cols": 5,
+  "scenario": 1,
+  "num_boxes": 1,
+  "seed": 10,
+  "walls": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "robot_start": [
+    3,
+    2
+  ],
+  "robot_dir": "n",
+  "boxes": {
+    "b1": [
+      2,
+      3
+    ]
+  },
+  "targets": [
+    [
+      4,
+      2
+    ]
+  ]
+}

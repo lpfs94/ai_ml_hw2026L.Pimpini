@@ -1,0 +1,15 @@
+case,scenario,success,replans,actions_executed,sim_time_sec
+Video1_Scenario3_5x5,3,False,6,12,32.3
+Video2_ReplanDemo_5x5,1,True,1,11,27.13
+Bench_S1_seed10,1,True,3,16,37.98
+Bench_S1_seed20,1,False,6,12,33.04
+Bench_S1_seed30,1,True,5,13,31.71
+Bench_S1_seed40,1,True,4,11,27.03
+Bench_S2_seed10,2,True,5,19,44.93
+Bench_S2_seed20,2,False,6,15,47.15
+Bench_S2_seed30,2,False,6,21,49.07
+Bench_S2_seed40,2,False,6,18,42.44
+Bench_S3_seed10,3,False,6,8,33.16
+Bench_S3_seed20,3,False,6,17,43.49
+Bench_S3_seed30,3,False,6,9,23.71
+Bench_S3_seed40,3,False,6,11,29.75
